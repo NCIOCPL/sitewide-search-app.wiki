@@ -1,10 +1,22 @@
 ## Embedding the Application on a Website
 
+### Accepted Query Parameters
 The module expects `GET` method requests to a web page that the application has been added to. The Query parameters the application listens for are:
-* `swKeyword` or `swkeyword` - the search terms for the search. This should be a URL encoded string, which a standard HTML `<form method="GET">` will do for you.
+* `swKeyword` or `swkeyword` - the search terms for the search. This should be a URL encoded string, which a standard HTML `<form method="get">` will do for you.
 * `page` - the page of the results, counting starts at 1. (Default: `1`)
 * `pageunit` - the number of results per page. (Default: `20`)
 
+### Example Form
+Given the search application is embedded on the page at `/search` the following is a basic form that would take the user to the search results page with the correct keyword.
+```
+<form method="get" action="/search" role="search">
+  <label for="search-box">Search terms</label>
+  <input id="search-box" type="search" name="swKeyword">
+  <button type="submit">Search</button>
+</form>
+```
+
+### HTML To add
 The following is the HTML to add to your webpage. Please replace all instances of `'<CHANGEME>'` with your site information.
 ```
 <div id="NCI-sws-app-root"></div>
