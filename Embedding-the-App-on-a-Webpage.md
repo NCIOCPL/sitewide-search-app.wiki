@@ -1,7 +1,7 @@
 The Site-wide search application is a React-based application meant to be embedded on a web page. It is normal to have a search box within the header of the site which sends users to a search results page with the terms the user entered into the search box. The following documents the structure of a valid form to submit the results and the html required to be on the results page.
 
 ## Example Form
-The following example assumes the search application is embedded on the page at `/search`. The following is a basic form that would take the user to the search results page with the correct keyword.
+The following example assumes the search application is embedded on the page at `/search`. This form would live some place like the web sites Header/Banner, so that it appears on every page. The following is a basic form that would take the user to the search results page with the correct keyword.
 ```
 <form method="get" action="/search" role="search">
   <label for="search-box">Search terms</label>
