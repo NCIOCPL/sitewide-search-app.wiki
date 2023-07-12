@@ -1,7 +1,8 @@
 The Site-wide search application is a React-based application meant to be embedded on a web page. It is normal to have a search box within the header of the site which sends users to a search results page with the terms the user entered into the search box. The following documents the structure of a valid form to submit the results and the html required to be on the results page.
 
 ## Example Form
-The following example assumes the search application is embedded on the page at `/search`. This form would live some place like the web sites Header/Banner, so that it appears on every page. The following is a basic form that would take the user to the search results page with the correct keyword.
+The following example assumes the search application is embedded on the page at `/search`. This form would live some place like the web sites Header/Banner, so that it appears on every page. The following is a basic form that would take the user to the search results page with the correct keyword. The form *must* use a `GET` method as the React app will be looking for a query parameter named `swKeyword` that contains the search terms.
+
 ```
 <form method="get" action="/search" role="search">
   <label for="search-box">Search terms</label>
@@ -9,12 +10,6 @@ The following example assumes the search application is embedded on the page at 
   <button type="submit">Search</button>
 </form>
 ```
-
-### Accepted Query Parameters
-The module expects `GET` method requests to a web page that the application has been added to. The Query parameters the application listens for are:
-* `swKeyword` or `swkeyword` - the search terms for the search. This should be a URL encoded string, which a standard HTML `<form method="get">` will do for you.
-* `page` - the page of the results, counting starts at 1. (Default: `1`)
-* `pageunit` - the number of results per page. (Default: `20`)
 
 ## HTML To add
 The following is the HTML to add to your webpage. Please replace all instances of `'<CHANGEME>'` with your site information.
@@ -67,3 +62,10 @@ The following is the HTML to add to your webpage. Please replace all instances o
 </Script>
 <Script id="NCI-sws-app-root-js-file" src="https://www.cancer.gov/app-modules/sitewide-search-app/sitewide-search-app.v1.3.0/static/js/main.js" type="text/javascript" onload="window.SitewideSearchApp(window.NCI_sws_app_root_js_config)" defer="defer"></Script>
 ```
+
+## Additional Notes:
+### Accepted Query Parameters for the app
+The module expects `GET` method requests to a web page that the application has been added to. The Query parameters the application listens for are:
+* `swKeyword` or `swkeyword` - the search terms for the search. This should be a URL encoded string, which a standard HTML `<form method="get">` will do for you.
+* `page` - the page of the results, counting starts at 1. (Default: `1`)
+* `pageunit` - the number of results per page. (Default: `20`)
