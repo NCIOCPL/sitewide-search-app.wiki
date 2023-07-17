@@ -38,9 +38,9 @@ The following is the HTML to add to your webpage. Please replace all instances o
 		canonicalHost: '<CHANGEME>',
 		// The page size options to display at the bottom of the results.
 		dropdownOptions: [20, 50],
-        // The API endpoint for showing Dictionary of Cancer Term definitions
-        // with search results.
-        glossaryEndpoint = null,
+                // The API endpoint for showing Dictionary of Cancer Term definitions
+                // with search results.
+                glossaryEndpoint: null,
 		// The website language. Note: only English and Spanish are supported.
 		language: 'en',
 		// This is the ID of the div where the app should be loaded.
