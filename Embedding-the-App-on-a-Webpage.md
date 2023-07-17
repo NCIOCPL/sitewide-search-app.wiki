@@ -20,7 +20,7 @@ The following is the HTML to add to your webpage. Please replace all instances o
 		// NCI Digital Platform Analytics Tags. See additional notes.
 		analyticsChannel: 'Search',
 		analyticsContentGroup: 'Global Search',
-		analyticsHandler: 'EddlAnalyticsProvider',
+		analyticsHandler: 'EddlAnalyticsHandler',
 		analyticsPublishedDate: '02/02/2011 - 07:00',
 		appId: '@@/DEFAULT_SWS_APP_ID',
 		// This is your base hostname. 
