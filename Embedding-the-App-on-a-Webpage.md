@@ -15,7 +15,7 @@ The following example assumes the search application is embedded on the page at 
 The following is the HTML to add to your webpage. Please replace all instances of `'<CHANGEME>'` with your site information.
 ```
 <div id="NCI-sws-app-root"></div>
-<Script id="NCI-sws-app-root-js-config" type="text/javascript">
+<script id="NCI-sws-app-root-js-config" type="text/javascript">
 	window.NCI_sws_app_root_js_config = {
 		// NCI Digital Platform Analytics Tags. See additional notes.
 		analyticsChannel: 'Search',
@@ -23,44 +23,57 @@ The following is the HTML to add to your webpage. Please replace all instances o
 		analyticsHandler: 'EddlAnalyticsHandler',
 		analyticsPublishedDate: '02/02/2011 - 07:00',
 		appId: '@@/DEFAULT_SWS_APP_ID',
+
 		// This is your base hostname. 
 		// e.g., 'https://www.cancer.gov'
 		baseHost: '<CHANGEME>',
+
 		// This is the path of the page hosting the app.
 		// e.g., '/search'
 		basePath: '<CHANGEME>',
+
 		// This is the API endpoint for the best bets service. Leave null
 		// if you do not want best bets to appear. (You most likely do not
 		// want this enabled.)
 		bestbetsEndpoint: null,
+
 		// This is the host for the <link rel="canonical"> tag.
 		// E.g., 'https://www.cancer.gov'
 		canonicalHost: '<CHANGEME>',
+
 		// The page size options to display at the bottom of the results.
 		dropdownOptions: [20, 50],
+
                 // The API endpoint for showing Dictionary of Cancer Term definitions
                 // with search results.
                 glossaryEndpoint: null,
+
 		// The website language. Note: only English and Spanish are supported.
 		language: 'en',
+
 		// This is the ID of the div where the app should be loaded.
 		rootId: 'NCI-sws-app-root',
+
 		// The search collection being used. For non-www web sites this should
 		// be 'doc'.
 		searchCollection: 'doc',
+
 		// The base URL of the search API. 
 		searchEndpoint: 'https://webapis.cancer.gov/sitewidesearch/v1/',
+
 		// Filter results to those URLs (minus the protocol) beginning
 		// with this string. Use 'all' to include all NCI results.
 		// e.g., 'www.cancer.gov/nano'
 		searchSiteFilter: '<CHANGEME>',
+
 		// The name of the site to append to the meta title
 		siteName: 'NCI',
+
 		// The h1 title for the page.
 		title: 'Search Results',		
 	};
-</Script>
-<Script id="NCI-sws-app-root-js-file" src="https://www.cancer.gov/app-modules/sitewide-search-app/sitewide-search-app.v1.3.0/static/js/main.js" type="text/javascript" onload="window.SitewideSearchApp(window.NCI_sws_app_root_js_config)" defer="defer"></Script>
+</script>
+<script id="NCI-sws-app-root-js-file" src="https://www.cancer.gov/app-modules/sitewide-search-app/sitewide-search-app.v1.4.0/static/js/main.js" type="text/javascript" onload="window.SitewideSearchApp(window.NCI_sws_app_root_js_config)" defer="defer"></script>
 ```
 
 ## Additional Notes:
