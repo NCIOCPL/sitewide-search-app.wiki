@@ -3,7 +3,7 @@ The Site-wide search application is a React-based application meant to be embedd
 ## Example Form
 The following example assumes the search application is embedded on the page at `/search`. This form would live some place like the web sites Header/Banner, so that it appears on every page. The following is a basic form that would take the user to the search results page with the correct keyword. The form *must* use a `GET` method as the React app will be looking for a query parameter named `swKeyword` that contains the search terms.
 
-```
+```html
 <form method="get" action="/search" role="search">
   <label for="search-box">Search terms</label>
   <input id="search-box" type="search" name="swKeyword">
@@ -13,7 +13,7 @@ The following example assumes the search application is embedded on the page at 
 
 ## HTML To add
 The following is the HTML to add to your webpage. Please replace all instances of `'<CHANGEME>'` with your site information.
-```
+```javascript
 <div id="NCI-sws-app-root"></div>
 <script id="NCI-sws-app-root-js-config" type="text/javascript">
 	window.NCI_sws_app_root_js_config = {
