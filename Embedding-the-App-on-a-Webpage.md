@@ -13,7 +13,7 @@ The following example assumes the search application is embedded on the page at 
 
 ## HTML To add
 The following is the HTML to add to your webpage. Please replace all instances of `'<CHANGEME>'` with your site information.
-```javascript
+```html
 <div id="NCI-sws-app-root"></div>
 <script id="NCI-sws-app-root-js-config" type="text/javascript">
 	window.NCI_sws_app_root_js_config = {
