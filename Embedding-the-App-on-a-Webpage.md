@@ -76,6 +76,9 @@ The following is the HTML to add to your webpage. Please replace all instances o
 <script id="NCI-sws-app-root-js-file" src="https://www.cancer.gov/app-modules/sitewide-search-app/sitewide-search-app.v1.4.0/static/js/main.js" type="text/javascript" onload="window.SitewideSearchApp(window.NCI_sws_app_root_js_config)" defer="defer"></script>
 ```
 
+_**Note:**_ Check the [releases](https://github.com/NCIOCPL/sitewide-search-app/releases) for the most recent version and update the linked version in the last `<script>` tag.
+
+
 ## Additional Notes:
 ### Accepted Query Parameters for the app
 The module expects `GET` method requests to a web page that the application has been added to. The Query parameters the application listens for are:
